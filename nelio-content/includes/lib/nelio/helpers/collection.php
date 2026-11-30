@@ -24,19 +24,19 @@ function every( array $collection, callable $predicate ): bool {
  *
  * @template T
  *
- * @param array<T> $collection The collection to iterate over.
- * @param callable $predicate  The function invoked per iteration.
+ * @param array<T>               $collection The collection to iterate over.
+ * @param callable(T):mixed|null $predicate  The function invoked per iteration.
  *
  * @return T|null the the matched element, else `null`
  */
 function find( $collection, $predicate = null ) {
 	$predicate = is_null( $predicate ) ? __NAMESPACE__ . '\identity' : $predicate;
-	return array_reduce(
-		$collection,
-		/** @phpstan-ignore-next-line Too complicated to type */
-		fn( $result, $item ) => empty( $result ) && $predicate( $item ) ? $item : $result,
-		null
-	);
+	foreach ( $collection as $item ) {
+		if ( $predicate( $item ) ) {
+			return $item;
+		}
+	}
+	return null;
 }
 
 /**

@@ -94,6 +94,7 @@ return array(
     'Nelio_Content_Gutenberg' => $baseDir . '/admin/editors/class-nelio-content-gutenberg.php',
     'Nelio_Content_Help_Page' => $baseDir . '/admin/pages/class-nelio-content-help-page.php',
     'Nelio_Content_ICS_Calendar_Setting' => $baseDir . '/admin/settings/class-nelio-content-ics-calendar-setting.php',
+    'Nelio_Content_Icons' => $baseDir . '/includes/helpers/class-nelio-content-icons.php',
     'Nelio_Content_Ics_Calendar' => $baseDir . '/public/class-nelio-content-ics-calendar.php',
     'Nelio_Content_Input_Setting' => $baseDir . '/includes/lib/settings/class-nelio-content-input-setting.php',
     'Nelio_Content_Install' => $baseDir . '/includes/utils/class-nelio-content-install.php',

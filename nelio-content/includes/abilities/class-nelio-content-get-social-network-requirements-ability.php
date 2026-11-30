@@ -69,7 +69,7 @@ class Nelio_Content_Get_Social_Network_Requirements_Ability extends Nelio_Conten
 			'nelio-content/get-social-network-requirements',
 			array(
 				'label'               => _x( 'Get social network requirements', 'command', 'nelio-content' ),
-				'description'         => 'Discover network text limits, supported message formats and single-attachment requirements before scheduling. These are configured requirements; a social network may still reject a message at publication time.',
+				'description'         => _x( 'Discover network text limits, supported message formats and single-attachment requirements before scheduling. These are configured requirements; a social network may still reject a message at publication time.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-profiles',
 				'input_schema'        => $this->object_schema(
 					array(

@@ -218,6 +218,9 @@ class Nelio_Content {
 		$aux = Nelio_Content_Cloud::instance();
 		$aux->init();
 
+		$aux = Nelio_Content_Icons::instance();
+		$aux->init();
+
 		$aux = Nelio_Content_Post_Saving::instance();
 		$aux->init();
 

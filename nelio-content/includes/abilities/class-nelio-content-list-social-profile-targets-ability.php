@@ -34,7 +34,7 @@ class Nelio_Content_List_Social_Profile_Targets_Ability extends Nelio_Content_Ab
 			'nelio-content/list-social-profile-targets',
 			array(
 				'label'               => _x( 'List social profile targets', 'command', 'nelio-content' ),
-				'description'         => 'List accessible destinations for a connected profile, such as Pinterest boards, before creating a message. Requires access to the profile. Returns destination names only, without credentials or connection changes.',
+				'description'         => _x( 'List accessible destinations for a connected profile, such as Pinterest boards, before creating a message. Requires access to the profile. Returns destination names only, without credentials or connection changes.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-profiles',
 				'input_schema'        => $this->object_schema(
 					array(

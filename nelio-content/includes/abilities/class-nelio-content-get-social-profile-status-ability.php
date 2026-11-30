@@ -26,7 +26,7 @@ class Nelio_Content_Get_Social_Profile_Status_Ability extends Nelio_Content_Abil
 			'nelio-content/get-social-profile-status',
 			array(
 				'label'               => _x( 'Get social profile status', 'command', 'nelio-content' ),
-				'description'         => 'Inspect accessible profiles for valid or renew status. Renew means reauthentication is needed. Does not reconnect profiles or send notifications.',
+				'description'         => _x( 'Inspect accessible profiles for valid or renew status. Renew means reauthentication is needed. Does not reconnect profiles or send notifications.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-profiles',
 				'input_schema'        => $input_schema,
 				'output_schema'       => $this->page_schema( $this->profile_schema(), 'A page of accessible profiles and their reported valid or renew connection state. No reconnection is performed.' ),

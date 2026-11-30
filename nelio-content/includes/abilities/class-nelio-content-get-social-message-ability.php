@@ -30,7 +30,7 @@ class Nelio_Content_Get_Social_Message_Ability extends Nelio_Content_Ability {
 			'nelio-content/get-social-message',
 			array(
 				'label'               => _x( 'Get social message', 'command', 'nelio-content' ),
-				'description'         => 'Find an accessible message on one calendar page. Supply its date range and follow next_cursor until found or has_more is false. An empty page does not imply the message does not exist. A draft with planned dates linked to an unpublished post is expected: scheduling activates automatically after post publication reaches Nelio Cloud.',
+				'description'         => _x( 'Find an accessible message on one calendar page. Supply its date range and follow next_cursor until found or has_more is false. An empty page does not imply the message does not exist. A draft with planned dates linked to an unpublished post is expected: scheduling activates automatically after post publication reaches Nelio Cloud.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-messages',
 				'input_schema'        => $this->object_schema( $input_properties, array_merge( $required_fields, array( 'message_id' ) ), 'Message ID, date range and optional filters for locating one message on a calendar page. Request the next pages until the message is found or no pages remain.' ),
 				'output_schema'       => $this->page_schema( $this->message_schema(), 'A page containing the requested accessible message when found, or no items. An empty page is inconclusive while has_more is true.' ),

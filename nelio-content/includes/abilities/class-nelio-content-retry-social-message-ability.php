@@ -25,7 +25,7 @@ class Nelio_Content_Retry_Social_Message_Ability extends Nelio_Content_Social_Me
 			'nelio-content/retry-social-message',
 			array(
 				'label'               => _x( 'Retry publishing a social message', 'command', 'nelio-content' ),
-				'description'         => 'Request immediate publication of one failed, non-recurring message. Available in Free and Premium with social editing, profile and related-post permissions. Requires status error, a connected profile and confirm_publication true. Existing content and network settings are preserved by Cloud. This may publish immediately. Repeating the request may cause another publication attempt. Never automatically retry after a timeout or assume that accepting the request proves publication.',
+				'description'         => _x( 'Request immediate publication of one failed, non-recurring message. Available in Free and Premium with social editing, profile and related-post permissions. Requires status error, a connected profile and confirm_publication true. Existing content and network settings are preserved by Cloud. This may publish immediately. Repeating the request may cause another publication attempt. Never automatically retry after a timeout or assume that accepting the request proves publication.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-messages',
 				'input_schema'        => $this->object_schema( $properties, array( 'message_id', 'start_date', 'end_date', 'confirm_publication' ), 'Locate the failed message on one page of calendar results and explicitly request an immediate publication attempt.' ),
 				'output_schema'       => $this->message_schema(),

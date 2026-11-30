@@ -25,7 +25,7 @@ class Nelio_Content_Delete_Social_Message_Ability extends Nelio_Content_Social_M
 			'nelio-content/delete-social-message',
 			array(
 				'label'               => _x( 'Delete a social message', 'command', 'nelio-content' ),
-				'description'         => 'Delete one unpublished, non-recurring social message from Nelio Content. Available in Free and Premium with social editing, profile and related-post permissions. Published, sent and Free preview messages are rejected. This does not delete an already published post from a social network. No following-occurrence or series deletion. After an ambiguous failure inspect the calendar before retrying.',
+				'description'         => _x( 'Delete one unpublished, non-recurring social message from Nelio Content. Available in Free and Premium with social editing, profile and related-post permissions. Published, sent and Free preview messages are rejected. This does not delete an already published post from a social network. No following-occurrence or series deletion. After an ambiguous failure inspect the calendar before retrying.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-messages',
 				'input_schema'        => $this->object_schema( $properties, array( 'message_id', 'start_date', 'end_date', 'scope' ), 'Locate one existing message on one page of calendar results and explicitly select single-message deletion.' ),
 				'output_schema'       => $this->object_schema(

@@ -4,8 +4,8 @@ Donate Link: https://neliosoftware.com/content/?utm_source=wordpressorg&utm_medi
 Tags: editorial calendar, social media, social media scheduler, auto post, content marketing
 Requires PHP: 7.4
 Requires at least: 6.7
-Tested up to: 7.1
-Stable tag: 5.0.2
+Tested up to: 7.2
+Stable tag: 5.0.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -341,6 +341,11 @@ If you have more questions, visit our [Knowledge Base](https://neliosoftware.com
 
 
 == Changelog ==
+
+= 5.0.3 (November 30, 2026) =
+* Add WordPress 7.2 compatibility for custom post statuses, including status icons, while retaining support for earlier WordPress versions.
+* Preserve statuses added by other plugins and existing editing permissions, scheduling, and password controls.
+* Update admin menu icon for WordPress 7.2.
 
 = 5.0.2 (November 16, 2026) =
 * Fix stored XSS in external featured images.
@@ -781,5 +786,5 @@ If you have more questions, visit our [Knowledge Base](https://neliosoftware.com
 
 == Upgrade Notice ==
 
-= 5.0.2 (November 16, 2026) =
-Security improvements.
+= 5.0.3 (November 30, 2026) =
+Add compatibility with WordPress 7.2.

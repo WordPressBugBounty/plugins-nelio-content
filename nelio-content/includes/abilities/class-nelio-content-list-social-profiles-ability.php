@@ -26,7 +26,7 @@ class Nelio_Content_List_Social_Profiles_Ability extends Nelio_Content_Ability {
 			'nelio-content/list-social-profiles',
 			array(
 				'label'               => _x( 'List social profiles', 'command', 'nelio-content' ),
-				'description'         => 'List accessible connected profiles, their existing labels and available saved publication/reshare frequencies shared across automation groups. All requested labels must match. Status is valid or renew; no credentials or connection changes are returned.',
+				'description'         => _x( 'List accessible connected profiles, their existing labels and available saved publication/reshare frequencies shared across automation groups. All requested labels must match. Status is valid or renew; no credentials or connection changes are returned.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-profiles',
 				'input_schema'        => $input_schema,
 				'output_schema'       => $this->page_schema( $this->profile_schema(), 'A page of accessible profiles with existing labels and safe account details. No credentials are returned.' ),

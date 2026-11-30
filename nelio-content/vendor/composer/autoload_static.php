@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitab939c9d7dae377466fd4c316921e082
+class ComposerStaticInit6bf73bf09f716b156b0a33f9a8b085d4
 {
     public static $prefixesPsr0 = array (
         'T' => 
@@ -112,6 +112,7 @@ class ComposerStaticInitab939c9d7dae377466fd4c316921e082
         'Nelio_Content_Gutenberg' => __DIR__ . '/../..' . '/admin/editors/class-nelio-content-gutenberg.php',
         'Nelio_Content_Help_Page' => __DIR__ . '/../..' . '/admin/pages/class-nelio-content-help-page.php',
         'Nelio_Content_ICS_Calendar_Setting' => __DIR__ . '/../..' . '/admin/settings/class-nelio-content-ics-calendar-setting.php',
+        'Nelio_Content_Icons' => __DIR__ . '/../..' . '/includes/helpers/class-nelio-content-icons.php',
         'Nelio_Content_Ics_Calendar' => __DIR__ . '/../..' . '/public/class-nelio-content-ics-calendar.php',
         'Nelio_Content_Input_Setting' => __DIR__ . '/../..' . '/includes/lib/settings/class-nelio-content-input-setting.php',
         'Nelio_Content_Install' => __DIR__ . '/../..' . '/includes/utils/class-nelio-content-install.php',
@@ -203,8 +204,8 @@ class ComposerStaticInitab939c9d7dae377466fd4c316921e082
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixesPsr0 = ComposerStaticInitab939c9d7dae377466fd4c316921e082::$prefixesPsr0;
-            $loader->classMap = ComposerStaticInitab939c9d7dae377466fd4c316921e082::$classMap;
+            $loader->prefixesPsr0 = ComposerStaticInit6bf73bf09f716b156b0a33f9a8b085d4::$prefixesPsr0;
+            $loader->classMap = ComposerStaticInit6bf73bf09f716b156b0a33f9a8b085d4::$classMap;
 
         }, null, ClassLoader::class);
     }

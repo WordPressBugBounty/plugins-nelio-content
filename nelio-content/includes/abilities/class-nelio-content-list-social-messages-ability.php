@@ -27,7 +27,7 @@ class Nelio_Content_List_Social_Messages_Ability extends Nelio_Content_Ability {
 			'nelio-content/list-social-messages',
 			array(
 				'label'               => _x( 'List social messages', 'command', 'nelio-content' ),
-				'description'         => 'Retrieve one page of messages for individual profiles in an inclusive site-local date range. Follow next_cursor even when filtering leaves an empty page. Drafts linked to unpublished posts can already have planned dates and are scheduled automatically after post publication reaches Nelio Cloud. This is expected and does not require rescheduling. Undated drafts may not appear in date queries.',
+				'description'         => _x( 'Retrieve one page of messages for individual profiles in an inclusive site-local date range. Follow next_cursor even when filtering leaves an empty page. Drafts linked to unpublished posts can already have planned dates and are scheduled automatically after post publication reaches Nelio Cloud. This is expected and does not require rescheduling. Undated drafts may not appear in date queries.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-messages',
 				'input_schema'        => $this->object_schema( $input_properties, $required_fields, 'Date range and optional filters for one page of accessible social message instances.' ),
 				'output_schema'       => $this->page_schema( $this->message_schema(), 'One page of messages for individual profiles matching the query and current user permissions.' ),

@@ -25,7 +25,7 @@ class Nelio_Content_Get_Series_Ability extends Nelio_Content_Series_Ability {
 			'nelio-content/get-series',
 			array(
 				'label'               => _x( 'Get series', 'command', 'nelio-content' ),
-				'description'         => 'Requires Nelio Content Premium. Read a saved series name, slug, plain-text description and current archive link from the configured series taxonomy, including empty series. Requires taxonomy assignment permission and editing capability in an enabled attached content type. Series identity and description are shared taxonomy data; access does not imply permission to read member posts. No membership, post counts, metadata, content rendering or external requests are included.',
+				'description'         => _x( 'Requires Nelio Content Premium. Read a saved series name, slug, plain-text description and current archive link from the configured series taxonomy, including empty series. Requires taxonomy assignment permission and editing capability in an enabled attached content type. Series identity and description are shared taxonomy data; access does not imply permission to read member posts. No membership, post counts, metadata, content rendering or external requests are included.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-series',
 				'input_schema'        => $this->object_schema( array( 'series_id' => $this->series_id_schema() ), array( 'series_id' ), 'An existing series ID from series discovery, resolved in the configured taxonomy.' ),
 				'output_schema'       => $this->object_schema( $fields, array_keys( $fields ), 'Saved series detail without member posts, counts or arbitrary metadata.' ),

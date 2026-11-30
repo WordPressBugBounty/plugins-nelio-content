@@ -463,7 +463,9 @@ class Nelio_Content_Admin {
 			return 'dashicons-admin-generic';
 		}
 
-		return 'data:image/svg+xml;base64,' . base64_encode( $icon );
+		return function_exists( 'wp_is_valid_icon_name' )
+			? 'nelio-content/logo'
+			: 'data:image/svg+xml;base64,' . base64_encode( $icon );
 	}
 
 	/**

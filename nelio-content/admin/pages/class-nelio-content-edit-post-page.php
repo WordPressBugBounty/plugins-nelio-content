@@ -293,6 +293,7 @@ class Nelio_Content_Edit_Post_Page {
 			),
 			'postId'     => $post_id,
 			'settings'   => array(
+				'usesEntityFieldsApi'    => function_exists( 'wp_update_entity_fields' ),
 				'nonce'                  => wp_create_nonce( "nelio_content_save_post_{$post_id}" ),
 				'qualityAnalysis'        => array(
 					'canImageBeAutoSet' => 'disabled' !== $settings->get( 'auto_feat_image' ),

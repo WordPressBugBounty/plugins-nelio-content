@@ -19,7 +19,7 @@ class Nelio_Content_Create_Editorial_Comment_Ability extends Nelio_Content_Edito
 			'nelio-content/create-editorial-comment',
 			array(
 				'label'               => _x( 'Create editorial comment', 'command', 'nelio-content' ),
-				'description'         => 'Requires Nelio Content Premium and permission to edit the selected saved post, with editorial comments enabled for its post type. Add one internal editorial comment as the authenticated current user. Leading and trailing whitespace is removed; text is plain, with HTML unsupported. Normal author and follower notifications may be sent according to site settings. Does not create a public WordPress reader comment or change followers. A failed request may already have saved the comment; list the discussion before retrying. No automatic retry is performed.',
+				'description'         => _x( 'Requires Nelio Content Premium and permission to edit the selected saved post, with editorial comments enabled for its post type. Add one internal editorial comment as the authenticated current user. Leading and trailing whitespace is removed; text is plain, with HTML unsupported. Normal author and follower notifications may be sent according to site settings. Does not create a public WordPress reader comment or change followers. A failed request may already have saved the comment; list the discussion before retrying. No automatic retry is performed.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-comments',
 				'input_schema'        => $this->object_schema( $properties, array( 'post_id', 'comment' ), 'Saved post identity and attributes for accessing its internal editorial discussion.' ),
 				'output_schema'       => $this->comment_schema(),

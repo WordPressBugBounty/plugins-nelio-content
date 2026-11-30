@@ -88,7 +88,7 @@ class Nelio_Content_Get_Calendar_Ability extends Nelio_Content_Ability {
 			'nelio-content/get-calendar',
 			array(
 				'label'               => _x( 'Get editorial calendar', 'command', 'nelio-content' ),
-				'description'         => 'Retrieve one page of posts or social messages for inclusive site-local calendar days. Select item_type for each stream. Tasks are available through the Premium task ability. Dates include offsets; unscheduled posts are excluded.',
+				'description'         => _x( 'Retrieve one page of posts or social messages for inclusive site-local calendar days. Select item_type for each stream. Tasks are available through the Premium task ability. Dates include offsets; unscheduled posts are excluded.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-calendar',
 				'input_schema'        => $this->object_schema( $input_properties, array( 'start_date', 'end_date' ), 'Inclusive site-local date range, calendar stream and optional filters. Posts and social messages are requested in separate pages; unscheduled posts are excluded.' ),
 				'output_schema'       => $this->page_schema( $item_schema, 'One page of posts or social messages the current user can access with their IDs and publication dates. Each item_type is requested separately; the response does not give a combined total.' ),

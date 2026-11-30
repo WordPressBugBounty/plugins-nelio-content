@@ -17,7 +17,7 @@ class Nelio_Content_Create_Editorial_Task_Ability extends Nelio_Content_Editoria
 			'nelio-content/create-editorial-task',
 			array(
 				'label'               => _x( 'Create editorial task', 'command', 'nelio-content' ),
-				'description'         => 'Create one pending editorial task. Requires Nelio Content Premium and permission to create tasks for the related post, or unrestricted task permission for standalone tasks. Defaults to the current user as assignee and the site timezone. Supports exact and relative due dates. Normal assignment notifications may be sent after confirmed creation. A failed request may already have created the task; inspect the calendar before retrying.',
+				'description'         => _x( 'Create one pending editorial task. Requires Nelio Content Premium and permission to create tasks for the related post, or unrestricted task permission for standalone tasks. Defaults to the current user as assignee and the site timezone. Supports exact and relative due dates. Normal assignment notifications may be sent after confirmed creation. A failed request may already have created the task; inspect the calendar before retrying.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-tasks',
 				'input_schema'        => $this->object_schema( $properties, array( 'task', 'date_value' ), 'Task attributes and identification required for this editorial task operation.' ),
 				'output_schema'       => $this->task_schema(),

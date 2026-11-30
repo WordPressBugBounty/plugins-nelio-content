@@ -27,7 +27,7 @@ class Nelio_Content_Get_Social_Publishing_Errors_Ability extends Nelio_Content_A
 			'nelio-content/get-social-publishing-errors',
 			array(
 				'label'               => _x( 'Get social publishing errors', 'command', 'nelio-content' ),
-				'description'         => 'List failed messages for individual profiles in a date range. Raw provider error text is excluded because it can contain credentials. Failure timestamps and retry eligibility are not available from this contract.',
+				'description'         => _x( 'List failed messages for individual profiles in a date range. Raw provider error text is excluded because it can contain credentials. Failure timestamps and retry eligibility are not available from this contract.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-messages',
 				'input_schema'        => $this->object_schema( array_diff_key( $input_properties, array( 'status' => true ) ), $required_fields, 'Date range and optional filters for one page of failed social message instances.' ),
 				'output_schema'       => $this->page_schema( $this->message_schema(), 'One page of messages with status error. Unfiltered provider error details, failure timestamps and retry eligibility are not returned.' ),

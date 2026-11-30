@@ -32,7 +32,7 @@ class Nelio_Content_List_Editorial_Tasks_Ability extends Nelio_Content_Editorial
 			'nelio-content/list-editorial-tasks',
 			array(
 				'label'               => _x( 'List editorial tasks', 'command', 'nelio-content' ),
-				'description'         => 'Requires Nelio Content Premium. Retrieve one page of editorial tasks due in an inclusive site-local date range. Visibility respects task editor permission, assignment and related post access. Due dates retain their timezone field.',
+				'description'         => _x( 'Requires Nelio Content Premium. Retrieve one page of editorial tasks due in an inclusive site-local date range. Visibility respects task editor permission, assignment and related post access. Due dates retain their timezone field.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-tasks',
 				'input_schema'        => $this->object_schema( $input_properties, array( 'start_date', 'end_date' ), 'Inclusive site-local due-date range and optional post, assignee and completion filters for visible Premium editorial tasks.' ),
 				'output_schema'       => $this->page_schema( $this->task_schema(), 'One page of tasks visible through task permissions, assignment or related post editing access. Task due dates retain their own timezone.' ),

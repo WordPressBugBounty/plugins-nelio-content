@@ -36,43 +36,43 @@ class Nelio_Content_Abilities {
 		$categories = array(
 			'calendar'       => array(
 				'label'       => _x( 'Editorial Calendar', 'text', 'nelio-content' ),
-				'description' => 'Retrieve WordPress posts and social messages scheduled in the editorial calendar, change post publication dates, and create draft copies with the required editing, creation and publishing permissions.',
+				'description' => _x( 'Retrieve WordPress posts and social messages scheduled in the editorial calendar, change post publication dates, and create draft copies with the required editing, creation and publishing permissions.', 'text', 'nelio-content' ),
 			),
 			'profiles'       => array(
 				'label'       => _x( 'Social Profiles', 'text', 'nelio-content' ),
-				'description' => 'Discover connected social profiles, their labels, and connection status to select publishing accounts and identify profiles needing attention.',
+				'description' => _x( 'Discover connected social profiles, their labels, and connection status to select publishing accounts and identify profiles needing attention.', 'text', 'nelio-content' ),
 			),
 			'messages'       => array(
 				'label'       => _x( 'Social Messages', 'text', 'nelio-content' ),
-				'description' => 'Inspect social messages, scheduled timelines, and publishing failures, schedule and update messages, delete unpublished messages, retry failed publications, inspect automation settings and templates, and generate timelines when the required features and permissions are available.',
+				'description' => _x( 'Inspect social messages, scheduled timelines, and publishing failures, schedule and update messages, delete unpublished messages, retry failed publications, inspect automation settings and templates, and generate timelines when the required features and permissions are available.', 'text', 'nelio-content' ),
 			),
 			'tasks'          => array(
 				'label'       => _x( 'Editorial Tasks', 'text', 'nelio-content' ),
-				'description' => 'Retrieve editorial task assignments, due dates, and completion status to coordinate content preparation and review.',
+				'description' => _x( 'Retrieve editorial task assignments, due dates, and completion status to coordinate content preparation and review.', 'text', 'nelio-content' ),
 			),
 			'comments'       => array(
 				'label'       => _x( 'Editorial Comments', 'text', 'nelio-content' ),
-				'description' => 'Read internal post discussions and add editorial comments to coordinate content preparation, with post editing permissions and normal author and follower notifications.',
+				'description' => _x( 'Read internal post discussions and add editorial comments to coordinate content preparation, with post editing permissions and normal author and follower notifications.', 'text', 'nelio-content' ),
 			),
 			'references'     => array(
 				'label'       => _x( 'Editorial References', 'text', 'nelio-content' ),
-				'description' => 'Inspect saved links used as editorial sources and inspiration, their relationships to editable posts and their bibliographic information, suggest individual links discard suggestions and edit shared bibliography without changing post content, with access checks for internal content.',
+				'description' => _x( 'Inspect saved links used as editorial sources and inspiration, their relationships to editable posts and their bibliographic information, suggest individual links discard suggestions and edit shared bibliography without changing post content, with access checks for internal content.', 'text', 'nelio-content' ),
 			),
 			'future-actions' => array(
 				'label'       => _x( 'Future Actions', 'text', 'nelio-content' ),
-				'description' => 'Inspect saved post changes planned for the future, their authorized configuration and scheduling state without executing or rescheduling them or inferring successful execution.',
+				'description' => _x( 'Inspect saved post changes planned for the future, their authorized configuration and scheduling state without executing or rescheduling them or inferring successful execution.', 'text', 'nelio-content' ),
 			),
 			'series'         => array(
 				'label'       => _x( 'Content Series', 'text', 'nelio-content' ),
-				'description' => 'Discover and manage content series, read saved descriptions and archive links, add or remove editable posts and reorder complete authorized collections using the configured taxonomy, without exposing inaccessible members or totals.',
+				'description' => _x( 'Discover and manage content series, read saved descriptions and archive links, add or remove editable posts and reorder complete authorized collections using the configured taxonomy, without exposing inaccessible members or totals.', 'text', 'nelio-content' ),
 			),
 			'site'           => array(
 				'label'       => _x( 'Site Status', 'text', 'nelio-content' ),
-				'description' => 'Inspect local installation readiness, current-user permissions and feature requirements to explain operational blockers without exposing credentials or contacting providers.',
+				'description' => _x( 'Inspect local installation readiness, current-user permissions and feature requirements to explain operational blockers without exposing credentials or contacting providers.', 'text', 'nelio-content' ),
 			),
 			'analytics'      => array(
 				'label'       => _x( 'Analytics', 'text', 'nelio-content' ),
-				'description' => 'Retrieve available post engagement and pageview metrics to assess content performance and inform editorial planning.',
+				'description' => _x( 'Retrieve available post engagement and pageview metrics to assess content performance and inform editorial planning.', 'text', 'nelio-content' ),
 			),
 		);
 		foreach ( $categories as $slug => $category ) {

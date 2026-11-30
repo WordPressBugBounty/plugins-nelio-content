@@ -32,7 +32,7 @@ class Nelio_Content_Get_Post_Analytics_Ability extends Nelio_Content_Ability {
 			'nelio-content/get-post-analytics',
 			array(
 				'label'               => _x( 'Get post analytics', 'command', 'nelio-content' ),
-				'description'         => 'Read cached lifetime analytics without refreshing providers. Engagement contains available network counters and WordPress comments; pageviews come from the configured Google Analytics property. Zero does not prove provider coverage. No date-range breakdown is available.',
+				'description'         => _x( 'Read cached lifetime analytics without refreshing providers. Engagement contains available network counters and WordPress comments; pageviews come from the configured Google Analytics property. Zero does not prove provider coverage. No date-range breakdown is available.', 'text', 'nelio-content' ),
 				'category'            => 'nelio-content-analytics',
 				'input_schema'        => $this->object_schema(
 					array(
