@@ -908,6 +908,10 @@ class Nelio_Content_Post_Helper {
 	 */
 	private function get_the_excerpt( $post ) {
 
+		if ( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) {
+			return '';
+		}
+
 		if ( ! empty( $post->post_excerpt ) ) {
 			$excerpt = $post->post_excerpt;
 		} else {
@@ -1044,6 +1048,10 @@ class Nelio_Content_Post_Helper {
 	 * @return string
 	 */
 	private function get_the_content( $post ) {
+
+		if ( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) {
+			return '';
+		}
 
 		$aux = Nelio_Content_Public::instance();
 		remove_filter( 'the_content', array( $aux, 'remove_share_blocks' ), 99 );

@@ -485,11 +485,15 @@ class Nelio_Content_Post_REST_Controller extends WP_REST_Controller {
 	 */
 	public function check_if_user_can_view_post( $request ) {
 
+		$post_id = absint( $request['id'] );
+		if ( post_password_required( $post_id ) && ! current_user_can( 'edit_post', $post_id ) ) {
+			return false;
+		}
+
 		if ( nelio_content_can_current_user_manage_plugin() ) {
 			return true;
 		}
 
-		$post_id = absint( $request['id'] );
 		if ( $this->can_current_user_view_calendar_post( $post_id ) ) {
 			return true;
 		}
@@ -830,8 +834,11 @@ class Nelio_Content_Post_REST_Controller extends WP_REST_Controller {
 			}
 
 			if (
-				! current_user_can( 'read_post', $post->ID ) &&
-				! $this->can_current_user_view_calendar_post( $post->ID )
+				( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) ||
+				(
+					! current_user_can( 'read_post', $post->ID ) &&
+					! $this->can_current_user_view_calendar_post( $post->ID )
+				)
 			) {
 				continue;
 			}
@@ -867,8 +874,11 @@ class Nelio_Content_Post_REST_Controller extends WP_REST_Controller {
 			}
 
 			if (
-				! current_user_can( 'read_post', $post->ID ) &&
-				! $this->can_current_user_view_calendar_post( $post->ID )
+				( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) ||
+				(
+					! current_user_can( 'read_post', $post->ID ) &&
+					! $this->can_current_user_view_calendar_post( $post->ID )
+				)
 			) {
 				continue;
 			}
