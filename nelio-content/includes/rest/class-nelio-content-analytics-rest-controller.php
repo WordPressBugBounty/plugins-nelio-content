@@ -252,7 +252,15 @@ class Nelio_Content_Analytics_REST_Controller extends WP_REST_Controller {
 		$refresh_token = $request['refresh-token'] ?? '';
 		$nonce         = $request['nonce'] ?? '';
 		$secret        = get_option( 'nc_api_secret', '' );
-		return md5( "{$token}{$refresh_token}{$secret}" ) === $nonce;
+
+		if ( empty( $secret ) ) {
+			return false;
+		}
+
+		return hash_equals(
+			md5( "{$token}{$refresh_token}{$secret}" ),
+			$nonce
+		);
 	}
 
 	/**
