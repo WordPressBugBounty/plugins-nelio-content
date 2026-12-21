@@ -411,7 +411,7 @@ class Nelio_Content_Post_Helper {
 			$post = get_post( $post );
 		}
 
-		if ( ! $post ) {
+		if ( ! $post || 'revision' === $post->post_type ) {
 			return false;
 		}
 
@@ -908,7 +908,7 @@ class Nelio_Content_Post_Helper {
 	 */
 	private function get_the_excerpt( $post ) {
 
-		if ( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) {
+		if ( 'revision' === $post->post_type || ( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) ) {
 			return '';
 		}
 
@@ -1049,7 +1049,7 @@ class Nelio_Content_Post_Helper {
 	 */
 	private function get_the_content( $post ) {
 
-		if ( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) {
+		if ( 'revision' === $post->post_type || ( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) ) {
 			return '';
 		}
 

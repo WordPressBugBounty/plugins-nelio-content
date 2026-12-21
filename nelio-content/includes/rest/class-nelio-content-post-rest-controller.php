@@ -486,6 +486,11 @@ class Nelio_Content_Post_REST_Controller extends WP_REST_Controller {
 	public function check_if_user_can_view_post( $request ) {
 
 		$post_id = absint( $request['id'] );
+		$post    = $post_id ? get_post( $post_id ) : null;
+		if ( ! $post || 'revision' === $post->post_type ) {
+			return false;
+		}
+
 		if ( post_password_required( $post_id ) && ! current_user_can( 'edit_post', $post_id ) ) {
 			return false;
 		}
@@ -834,6 +839,7 @@ class Nelio_Content_Post_REST_Controller extends WP_REST_Controller {
 			}
 
 			if (
+				'revision' === $post->post_type ||
 				( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) ||
 				(
 					! current_user_can( 'read_post', $post->ID ) &&
@@ -874,6 +880,7 @@ class Nelio_Content_Post_REST_Controller extends WP_REST_Controller {
 			}
 
 			if (
+				'revision' === $post->post_type ||
 				( post_password_required( $post ) && ! current_user_can( 'edit_post', $post->ID ) ) ||
 				(
 					! current_user_can( 'read_post', $post->ID ) &&
